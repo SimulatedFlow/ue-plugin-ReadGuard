@@ -87,7 +87,7 @@ with anything, and it never claims to.
 
 ---
 
-Full documentation: **<https://wiki.teufel-engineering.com/en/readguard/documentation>**
+Full documentation: **<https://wiki.teufel-engineering.com/en/ReadGuard/documentation>**
 Support: <mailto:teufelsilvan@gmail.com>
 
 <!-- SF-STORE-BLOCK:BEGIN -->

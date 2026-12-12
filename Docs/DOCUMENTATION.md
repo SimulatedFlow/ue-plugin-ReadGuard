@@ -2,7 +2,7 @@
 
 **Unreal Engine 5.8 · Win64 · one runtime module · full C++ source included · no third-party code**
 
-Online copy of this page: **<https://wiki.teufel-engineering.com/en/readguard/documentation>**
+Online copy of this page: **<https://wiki.teufel-engineering.com/en/ReadGuard/documentation>**
 
 ---
 
@@ -828,7 +828,7 @@ measuring the text a game is drawing when the game is not drawing anything.
 
 ## 17. Support
 
-Documentation: **<https://wiki.teufel-engineering.com/en/readguard/documentation>**
+Documentation: **<https://wiki.teufel-engineering.com/en/ReadGuard/documentation>**
 Support: <mailto:teufelsilvan@gmail.com>
 
 ---
